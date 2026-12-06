@@ -8,9 +8,9 @@
     "prepare": "lefthook install"
   },
   "devDependencies": {
-    "@commitlint/cli": "^21.2.4",
+    "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.1.0",
     "git-cliff": "^2.13.1",
-    "lefthook": "^2.2.3"
+    "lefthook": "^2.2.4"
   }
 }
