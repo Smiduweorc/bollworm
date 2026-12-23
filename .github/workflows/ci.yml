@@ -48,7 +48,7 @@ jobs:
           go-version: "1.27.5"
           cache: true
       # The same release as a local install; .golangci.yml holds the rules.
-      - uses: golangci/golangci-lint-action@v10
+      - uses: golangci/golangci-lint-action@v10.0.0
         with:
           version: v2.16.0
           install-only: true
