@@ -48,9 +48,9 @@ jobs:
           go-version: "1.27.5"
           cache: true
       # The same release as a local install; .golangci.yml holds the rules.
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10
         with:
-          version: v2.15.0
+          version: v2.16.0
           install-only: true
       - run: sudo apt-get update && sudo apt-get install -y shellcheck
       - run: make lint
